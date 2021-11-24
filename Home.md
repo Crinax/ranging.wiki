@@ -2,9 +2,9 @@
 
 > **Range helper classes based on iterators**
 
-# Content
+## Content
 
-1. Introduction
+1. [Introduction](https://github.com/Crinax/ranging/wiki/Introduction)
 2. Installation
     * NPM
     * Yarn
