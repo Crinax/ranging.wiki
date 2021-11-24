@@ -5,7 +5,7 @@
 ## Content
 
 1. [Introduction](https://github.com/Crinax/ranging/wiki/Introduction)
-2. Installation
+2. [Installation](https://github.com/Crinax/ranging/wiki/Installation)
     * NPM
     * Yarn
     * WEB
