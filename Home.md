@@ -8,6 +8,7 @@
 2. Installation
     * NPM
     * Yarn
+    * WEB
 3. API
     1. Types
         1. Options types
