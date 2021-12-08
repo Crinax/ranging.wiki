@@ -2,7 +2,7 @@
 
 ## Content
 
-1. [`NumberRange`](https://github.com/Crinax/ranging/wiki/usage/NumberRange)
+1. [`NumberRange`](https://github.com/Crinax/ranging/wiki/NumberRange)
 2. [`CharRange`](https://github.com/Crinax/ranging/wiki/CharRange)
 3. [`StringRange`](https://github.com/Crinax/ranging/wiki/StringRange)
 4. [`[TimeUnit]Range`](https://github.com/Crinax/ranging/wiki/TimeUnitRange)
