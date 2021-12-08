@@ -19,7 +19,7 @@ Now our code generate characters from `A` to `F`. Looks like easy. But now we ha
 Let's try to generate a range with **every second** value from the range from `A` to `F`.
 Use option `step` for that.
 ```javascript
-new NumberRange({
+new CharRange({
 	start: 'A',
 	end: 'F',
 	step: 2,
@@ -30,7 +30,7 @@ So now we have characters: `A`, `C`, `E`. Not bad, not bad.
 
 But here's the problem, we always get some kind of object, how do we get an array of these values? So answer is easy => use `...` operator.
 ```javascript
-[...new NumberRange({
+[...new CharRange({
 	start: 'A',
 	end: 'F',
 	step: 2,
