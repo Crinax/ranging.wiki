@@ -2,7 +2,7 @@
 
 ## Content
 
-1. [`NumberRange`](https://github.com/Crinax/ranging/wiki/NumberRange)
+1. [`NumberRange`](https://github.com/Crinax/ranging/wiki/Usage/NumberRange)
 2. [`CharRange`](https://github.com/Crinax/ranging/wiki/CharRange)
 3. [`StringRange`](https://github.com/Crinax/ranging/wiki/StringRange)
 4. [`[TimeUnit]Range`](https://github.com/Crinax/ranging/wiki/TimeUnitRange)
@@ -15,4 +15,4 @@
 11. [`MergeRange`](https://github.com/Crinax/ranging/wiki/MergeRange)
 11. [`ZipRange`](https://github.com/Crinax/ranging/wiki/ZipRange)
 11. [`ShuffleRange`](https://github.com/Crinax/ranging/wiki/ShuffleRange)
-11. [`Methods for all ranges`](https://github.com/Crinax/ranging/wiki/MethodsForAllRanges)
+11. [Methods for all ranges](https://github.com/Crinax/ranging/wiki/MethodsForAllRanges)
