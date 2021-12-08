@@ -57,7 +57,7 @@ How do you think, what array we're getting? Check you're self =>
 ```
 
 So, let's go on. What should we do if we want to get only a few values from a very large interval?
-Let's take interval from `5` to end of source and generate only `10` values
+Let's take interval from `5` to **end of source** and generate only `10` values
 
 ```javascript
 new StringRange({
