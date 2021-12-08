@@ -1,6 +1,6 @@
 # [Ranging](https://github.com/Crinax/ranging/wiki) / [Usage](https://github.com/Crinax/ranging/wiki/Usage) / CharRange
 
-## NumberRange
+## CharRange
 
 Very simple usage generate characters from `A` to `Z`
 ```javascript

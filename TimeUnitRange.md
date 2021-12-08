@@ -79,11 +79,11 @@ new DayRange({
 
 In the same way, you can make a schedule only for leap years at a certain time and on a certain day. Let it be May 5 at 15:00. We will make 10 tasks.
 ```javascript
-[...new YearRange({
+new YearRange({
 	start: new Date('2021-05-05T15:00:00.000Z'),
 	count: 10,
 	leapYear: true,
-})];
+});
 ```
 
 So... It's all about of `[TimeUnit]Range`
