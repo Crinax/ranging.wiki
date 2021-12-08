@@ -7,11 +7,9 @@
 1. [Introduction](https://github.com/Crinax/ranging/wiki/Introduction)
 <details>
     <summary>2. [Installation](https://github.com/Crinax/ranging/wiki/Installation)</summary>
-
         * [NPM](https://github.com/Crinax/ranging/wiki/Installation#npm)
         * [Yarn](https://github.com/Crinax/ranging/wiki/Installation#yarn)
         * [WEB](https://github.com/Crinax/ranging/wiki/Installation#web)
-        
 </details>
 3. [Usage](https://github.com/Crinax/ranging/wiki/Usage)
     1. [`NumberRange`](https://github.com/Crinax/ranging/wiki/NumberRange)
