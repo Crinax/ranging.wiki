@@ -76,7 +76,7 @@ new NumberRange({
 
 And we'll get correct range, from `100` to `101`: `100.0`, `100.1`, `100.2`, `100.3`, ..., `100.9`, `101`
 
-If you read the [README.md](https://github.com/Crinax/ranging/), you most likely noticed the approximation error
+If you read the [README.md](https://github.com/Crinax/ranging#floating-point-numbers), you most likely noticed the approximation error
 Let's sum float numbers from previous range =>
 ```javascript
 new NumberRange({
@@ -85,6 +85,16 @@ new NumberRange({
 	step: 0.1,
 	float: true,
 }).sum;
+```
+
+In the same way, you can use `product` getter to get product of numbers correctly.
+```javascript
+new NumberRange({
+	start: 100,
+	end: 101,
+	step: 0.1,
+	float: true,
+}).product;
 ```
 
 As result we'll get sum of numbers: `100.0`, `100.1`, `100.2`, `100.3`, ..., `100.9`, `101`

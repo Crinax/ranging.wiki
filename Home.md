@@ -23,7 +23,7 @@
     11. [`MergeRange`](https://github.com/Crinax/ranging/wiki/MergeRange)
     11. [`ZipRange`](https://github.com/Crinax/ranging/wiki/ZipRange)
     11. [`ShuffleRange`](https://github.com/Crinax/ranging/wiki/ShuffleRange)
-    11. [`Methods for all ranges`](https://github.com/Crinax/ranging/wiki/MethodsForAllRanges)
+    11. [Methods for all ranges](https://github.com/Crinax/ranging/wiki/MethodsForAllRanges)
 4. API
     1. Types
         1. Options types
