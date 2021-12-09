@@ -4,15 +4,15 @@
 
 So. Look => The simplest way to use it:
 - Create two ranges
-> ```javascript
-> const numbers = new NumberRange({ start: 10, end: 15 });
-> const chars = new CharRange({ start: 'A', end: 'Z' });
-> ```
+```javascript
+const numbers = new NumberRange({ start: 10, end: 15 });
+const chars = new CharRange({ start: 'A', end: 'Z' });
+```
 
 - Now, merge it
-> ```javascript
-> new MergeRange({ ranging: [numbers, chars] });
-> ```
+```javascript
+new MergeRange({ ranges: [numbers, chars] });
+```
 
 Looks like easy. Let's go on. Use count to get fixed length range
 ```javascript
