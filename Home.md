@@ -24,12 +24,12 @@
     11. [`ZipRange`](https://github.com/Crinax/ranging/wiki/ZipRange)
     11. [`ShuffleRange`](https://github.com/Crinax/ranging/wiki/ShuffleRange)
     11. [Methods for all ranges](https://github.com/Crinax/ranging/wiki/MethodsForAllRanges)
-4. API
-    1. Types
-        1. Options types
-        2. Generators types
-    2. Classes
-        1. Abstract classes
-        2. Other classes
-    3. Custom ranges
+4. [API] (https://github.com/Crinax/ranging/wiki/API)
+    1. [Types] (https://github.com/Crinax/ranging/wiki/Types)
+        1. [Options types] (https://github.com/Crinax/ranging/wiki/OptionsTypes)
+        2. [Generators types] (https://github.com/Crinax/ranging/wiki/GeneratorsTypes)
+    2. [Classes] (https://github.com/Crinax/ranging/wiki/Classes)
+        1. [Abstract classes] (https://github.com/Crinax/ranging/wiki/AbstractClasses)
+        2. [Other classes] (https://github.com/Crinax/ranging/wiki/OthersClasses)
+    3. [Custom ranges] (https://github.com/Crinax/ranging/wiki/CustomRanges)
     
