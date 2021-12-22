@@ -4,12 +4,12 @@
 
 ### Contents
 1. [Options types](https://github.com/Crinax/ranging/wiki/OptionsTypes)
-	1. [`AnyRangeOptionsT`](https://github.com/Crinax/ranging/wiki/OptionsTypes#AnyRangeOptionsT)
-	2. [`CharRangeOptionsT`](https://github.com/Crinax/ranging/wiki/OptionsTypes#CharRangeOptionsT)
-	3. [`ColorRangeOptionsT`](https://github.com/Crinax/ranging/wiki/OptionsTypes#ColorRangeOptionsT)
-	4. [`DateRangeOptionsT`](https://github.com/Crinax/ranging/wiki/OptionsTypes#DateRangeOptionsT)
-	5. [`NumberRangeOptionsT`](https://github.com/Crinax/ranging/wiki/OptionsTypes#NumberRangeOptionsT)
-	6. [`RangeOptionsT`](https://github.com/Crinax/ranging/wiki/OptionsTypes#RangeOptionsT)
+	1. [`RangeOptionsT`](https://github.com/Crinax/ranging/wiki/OptionsTypes#RangeOptionsT)
+	2. [`AnyRangeOptionsT`](https://github.com/Crinax/ranging/wiki/OptionsTypes#AnyRangeOptionsT)
+	3. [`CharRangeOptionsT`](https://github.com/Crinax/ranging/wiki/OptionsTypes#CharRangeOptionsT)
+	4. [`ColorRangeOptionsT`](https://github.com/Crinax/ranging/wiki/OptionsTypes#ColorRangeOptionsT)
+	5. [`DateRangeOptionsT`](https://github.com/Crinax/ranging/wiki/OptionsTypes#DateRangeOptionsT)
+	6. [`NumberRangeOptionsT`](https://github.com/Crinax/ranging/wiki/OptionsTypes#NumberRangeOptionsT)
 	7. [`StringRangeOptionsT`](https://github.com/Crinax/ranging/wiki/OptionsTypes#StringRangeOptionsT)
 	8. [`MergeRangeOptionsT`](https://github.com/Crinax/ranging/wiki/OptionsTypes#MergeRangeOptionsT)
 	9. [`ZipRangeOptionsT`](https://github.com/Crinax/ranging/wiki/OptionsTypes#ZipRangeOptionsT)

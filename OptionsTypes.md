@@ -5,36 +5,16 @@
 Some name are equivalent. For example `RangeOptionsT` and `IRangeOptions`, The only difference is that the first is a type, and the second is an interface
 
 ### RangeOptionsT
+Basic record: `RangeOptionsT<EdgeT, ItemT, DateT = EdgeT>`
+1. `start`(`EdgeT`) - value from which to start generation
+2. `end`(`EdgeT | DateT`) - value with wich generation ends
+3. `step`(`number`) - value by wich `start` is increased each time
+4. `count`(`number`) - value which shows number  of elements in range
+5. `map`(`(item: ItemT; index: number) => any`) - function (method) which is applied to each element and replaces it with result of execution
+6. `filter`(`(item: ItemT; index: number) => boolean`) - function (method) wich is applied to each element and return it if applying function returned true
 
-It's a base type. Some of the other types are built on its basis.
-```typescript
-interface IRangeOptions<EdgeT, ItemT, DateT = EdgeT> {
-	start?: EdgeT;
-	end?: EdgeT | DateT;
-	step?: number;
-	count?: number;
-	map?: (item: ItemT, index: number) => any;
-	filter?: (item: ItemT, index: number) => boolean;
-}
-
-type RangeOptionsT = IRangeOptions;
-```
+**It's a base type. Some of the other types are built on its basis.**
 
 ### AnyRangeOptionsT
 
-```typescript
-interface IAnyRangeOptions extends RangeOptionsT<any, any> { }
-
-/*
-interface IAnyRangeOptions {
-	start?: any;
-	end?: any;
-	step?: number;
-	count?: number;
-	map?: (item: any, index: number) => any;
-	filter?: (item: any, index: number) => boolean;
-}
-*/
-
-type RangeOptionsT = IAnyRangeOptions;
-```
+### CharRangeOptionsT
