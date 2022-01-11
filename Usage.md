@@ -16,3 +16,24 @@
 11. [`ZipRange`](https://github.com/Crinax/ranging/wiki/ZipRange)
 11. [`ShuffleRange`](https://github.com/Crinax/ranging/wiki/ShuffleRange)
 11. [Methods for all ranges](https://github.com/Crinax/ranging/wiki/MethodsForAllRanges)
+
+# Imports
+
+**Via `require`**
+```javascript
+const ranging = require('ranging');
+// or
+const { NumberRange } = require('ranging');
+```
+
+**Via `import`**
+```javascript
+import ranging from 'ranging';
+// or
+import { NumberRange } from 'ranging';
+```
+
+**WEB import**
+```html
+
+```
