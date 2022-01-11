@@ -18,4 +18,4 @@ Add next HTML Tag inside `<head></head>`:
 ```html
 <script src="https://cdn.jsdelivr.net/npm/ranging@{version}/build/index.js"></script>
 ```
-Where `{version}` - version you want to use (last: `3.0.0`)
+Where `{version}` - version you want to use (last: `3.0.2`)
