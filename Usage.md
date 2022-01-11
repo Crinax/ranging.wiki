@@ -17,7 +17,7 @@
 11. [`ShuffleRange`](https://github.com/Crinax/ranging/wiki/ShuffleRange)
 11. [Methods for all ranges](https://github.com/Crinax/ranging/wiki/MethodsForAllRanges)
 
-# Imports
+## Imports
 
 **Via `require`**
 ```javascript
