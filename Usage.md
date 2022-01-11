@@ -35,5 +35,12 @@ import { NumberRange } from 'ranging';
 
 **WEB import**
 ```html
-
+<!-- In <head></head> -->
+<script src="https://cdn.jsdelivr.net/npm/ranging@{version}/build/index.js"></script>
+```
+In javascript usage
+```javascript
+new ranging.NumberRange();
+// or
+const { NumberRange } = ranging;
 ```
